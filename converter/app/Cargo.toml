@@ -1,0 +1,13 @@
+[package]
+name = "resynth-converter"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "ResynthConverter"
+path = "src/main.rs"
+
+[dependencies]
+resynth = { path = "../core" }
+eframe = "0.27"
+rfd = "0.14"

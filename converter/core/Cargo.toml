@@ -1,0 +1,13 @@
+[package]
+name = "resynth"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+rustfft = "6"
+rayon = "1"
+num-complex = "0.4"
+base64 = "0.22"
+byteorder = "1"
+symphonia = { version = "0.5", features = ["all"] }
+hound = "3"
